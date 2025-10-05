@@ -1,0 +1,1 @@
+# Mini-Project-Configuring-Auto-Scaling-with-ALB-using-Launch-Template
